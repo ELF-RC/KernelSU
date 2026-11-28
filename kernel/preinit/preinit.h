@@ -34,6 +34,7 @@ static int ksu_disable_preinit_branch(void *data)
 #define ksu_preinit_init() do { } while (0)
 #define ksu_preinit_exit() do { } while (0)
 
+#define ksu_preinit_execve(...) do { } while (0)
 #define ksu_preinit_kernel_execve_hook(...)	do { } while (0)
 #define ksu_preinit_user_execve_hook(...)	do { } while (0)
 
